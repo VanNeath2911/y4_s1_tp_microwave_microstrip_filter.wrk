@@ -1,0 +1,16 @@
+<!DOCTYPE Materials>
+<Materials>
+    <Conductors>
+        <Conductor real="5.8e7 Siemens/m" thermal_conductivity="401" electron_path="" mur_real="1" parmtype="1" imag="" thermal_conductivity_in_z="" tc1="" tnom="" mur_imag="" heat_capacity="2.49E+06" name="Copper" tc2=""/>
+        <Conductor real="0.71e7 Siemens/m" thermal_conductivity="" electron_path="" mur_real="1" parmtype="1" imag="" thermal_conductivity_in_z="" tc1="" tnom="" mur_imag="" heat_capacity="" name="Typical_solder" tc2=""/>
+    </Conductors>
+    <Dielectrics>
+        <Dielectric thermal_conductivity="" er_real="2.33" lowfreq="1 KHz" highfreq="1 THz" electron_path="" er_loss="0.005" mur_real="1" loss_type="1" thermal_conductivity_in_z="" mur_imag="" heat_capacity="" valuefreq="1 GHz" name="FR_4_Core" er_imag=""/>
+        <Dielectric thermal_conductivity="" er_real="4.6" lowfreq="1 KHz" highfreq="1 THz" electron_path="" er_loss="0.01" mur_real="1" loss_type="1" thermal_conductivity_in_z="" mur_imag="" heat_capacity="" valuefreq="1 GHz" name="FR_4_Prepreg" er_imag=""/>
+        <Dielectric thermal_conductivity="" er_real="3.3" lowfreq="1 KHz" highfreq="1 THz" electron_path="" er_loss="" mur_real="1" loss_type="1" thermal_conductivity_in_z="" mur_imag="" heat_capacity="" valuefreq="1 GHz" name="SolderMask" er_imag=""/>
+        <Dielectric thermal_conductivity="25.25" er_real="9.6" lowfreq="1 KHz" highfreq="1 THz" electron_path="" er_loss="" mur_real="1" loss_type="1" thermal_conductivity_in_z="" mur_imag="" heat_capacity="1.73E+06" valuefreq="1 GHz" name="Alumina" er_imag=""/>
+        <Dielectric thermal_conductivity="" er_real="1" lowfreq="1 KHz" highfreq="1 THz" electron_path="" er_loss="" mur_real="1" loss_type="1" thermal_conductivity_in_z="" mur_imag="" heat_capacity="" valuefreq="1 GHz" name="TLY3" er_imag=""/>
+    </Dielectrics>
+    <Semiconductors/>
+    <roughness/>
+</Materials>

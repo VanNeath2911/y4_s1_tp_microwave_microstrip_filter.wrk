@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE microstrip_filter#2ewrk_lib microstrip_filter.wrk_lib
+ASSIGN microstrip_filter#2ewrk_lib libMode shared

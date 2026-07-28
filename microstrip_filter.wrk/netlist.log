@@ -1,0 +1,36 @@
+; Top Design: "microstrip_filter.wrk_lib:Filter:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="microstrip_filter.wrk_lib:Filter:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+model MSub1 MSUB H=31 mil Er=2.33 Mur=1 Cond=1.0E+50 Hu=1e+33 mm T=17 um TanD=0.005mm Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
+MLIN2:TL1  N__7 N__1 Subst="MSub1" W=w50 L=2.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+
+w50=2.31mm
+w81=1.00mm
+w54=2.00mm
+w129=0.32mm
+MLIN2:TL2  N__2 N__11 Subst="MSub1" W=w50 L=2.5 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MTEE_ADS:Tee1  N__1 N__16 N__6 Subst="MSub1" W1=w50 W2=w129 W3=w81 
+MTEE_ADS:Tee2  N__17 N__19 N__9 Subst="MSub1" W1=w129 W2=w129 W3=w54 
+MTEE_ADS:Tee3  N__18 N__2 N__12 Subst="MSub1" W1=w129 W2=w50 W3=w81 
+MLOC2:TL3  N__6 Subst="MSub1" W=w81 L=4.55 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLOC2:TL4  N__12 Subst="MSub1" W=w81 L=4.55 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLOC2:TL5  N__9 Subst="MSub1" W=w54 L=4.45 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL6  N__16 N__17 Subst="MSub1" W=w129 L=4.69 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+MLIN2:TL7  N__19 N__18 Subst="MSub1" W=w129 L=4.69 mm Wall1=2.5e+28 mm Wall2=2.5e+28 mm Mod=1 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=1.0 GHz Stop=15.0 GHz Step=0.01 GHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+Port:Term1  N__7 0 Num=1 Z=50 Ohm Noise=yes 
+Port:Term2  N__11 0 Num=2 Z=50 Ohm Noise=yes 

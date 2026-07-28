@@ -1,0 +1,26 @@
+
+hpeesofsim (*) 571.shp Nov  8 2022, MINT version 5
+    (64-bit windows built: Wed Nov 09, 2022 05:38:21 +0000)
+
+
+***** Simulation started at Mon Jan  5 15:49:24 2026
+      Running on host: "DESKTOP-RP6MEJN"
+      In Directory: "D:\IT\I4\TP\Microwave\microstrip_filter.wrk\data"
+      Process ID: 16592
+
+
+SP SP1[1] <microstrip_filter.wrk_lib:Filter:schematic>   freq=(1 GHz->15 GHz)
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(7.218750) > MaxRecommendValue(5.000000) for 'Wlargest/Wsmallest' in `Tee3'
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(6.250000) > MaxRecommendValue(5.000000) for 'Wlargest/Wsmallest' in `Tee2'
+
+Warning detected by hpeesofsim during SP analysis 'SP1'.
+    UserValue(7.218750) > MaxRecommendValue(5.000000) for 'Wlargest/Wsmallest' in `Tee1'
+
+
+
+Resource usage:
+  Total stopwatch time     =     3.04 seconds.
+
